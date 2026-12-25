@@ -85,7 +85,7 @@ Engineering mission-critical systems and actively contributing to open-source ec
 
 | Repository | Pull Request | Stars | Merged |
 |:---|:---|---:|:---:|
-| [`arkorlab/upwind`](https://github.com/arkorlab/upwind) | [#775 fix(upwind): parse pnpm-workspace.yaml with yaml in upwind migrate](https://github.com/arkorlab/upwind/pull/775) | 188 ★ | `2026-12-24` |
+| [`arkorlab/upwind`](https://github.com/arkorlab/upwind) | [#775 fix(upwind): parse pnpm-workspace.yaml with yaml in upwind migrate](https://github.com/arkorlab/upwind/pull/775) | 189 ★ | `2026-12-24` |
 | [`angular/angular`](https://github.com/angular/angular) | [#72621 fix(forms): attach standard schema issues to deepest existing fie…](https://github.com/angular/angular/pull/72621) | 101.6k ★ | `2026-12-23` |
 | [`gitextensions/gitextensions`](https://github.com/gitextensions/gitextensions) | [#13545 feat(clone): support partial clone filters (blobless and treeless)](https://github.com/gitextensions/gitextensions/pull/13545) | 8.7k ★ | `2026-12-22` |
 | [`fishaudio/fish-audio-typescript`](https://github.com/fishaudio/fish-audio-typescript) | [#130 fix: validate WebSocket handshake headers and reject control char…](https://github.com/fishaudio/fish-audio-typescript/pull/130) | 16 ★ | `2026-12-22` |
