@@ -17,7 +17,7 @@
 <br/>
 
 Architecting high-load, fault-tolerant backends for **High-Frequency Trading (HFT)** platforms, cloud-native **Kubernetes** infrastructure, and **local-first AI tooling**.
-Engineering mission-critical systems and contributing to open-source ecosystems (**Angular**, **GitExtensions**, **KubeStellar**).
+Engineering mission-critical systems and actively contributing to open-source ecosystems.
 
 </div>
 
@@ -78,7 +78,7 @@ Engineering mission-critical systems and contributing to open-source ecosystems 
 ### Explore Architecture & Activity
 
 <details>
-<summary><strong>🌍 Recent Open-Source Contributions</strong> — <sub>Angular, GitExtensions, KubeStellar, Upwind &amp; more</sub></summary>
+<summary><strong>🌍 Recent Open-Source Contributions</strong> — <sub>Auto-synced merged pull requests across public repositories</sub></summary>
 <br/>
 
 <!-- OSS_START -->
