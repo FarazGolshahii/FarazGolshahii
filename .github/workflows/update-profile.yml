@@ -1,0 +1,42 @@
+name: Sync Live Profile Telemetry
+
+on:
+  schedule:
+    - cron: '0 */12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-profile-telemetry
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate live telemetry SVGs and sync OSS feed
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_profile.py
+
+      - name: Commit and push updated telemetry
+        run: |
+          if [ -n "$(git status --porcelain assets/ README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/ README.md
+            git commit -m "chore(telemetry): sync live profile stats & OSS activity [skip ci]"
+            git push
+          else
+            echo "No telemetry changes detected."
+          fi

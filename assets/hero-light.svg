@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="220" viewBox="0 0 850 220" role="img" aria-label="Faraz Golshahi — Senior Software Engineer &amp; Distributed Systems Architect">
+  <defs>
+    <linearGradient id="hero_light_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <radialGradient id="hero_light_glow" cx="82%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.09"/>
+      <stop offset="60%" stop-color="#4F46E5" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hero_light_wave_area" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="hero_light_wave_stroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="hero_light_top_edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CBD5E1" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#0284C7" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#4F46E5" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="hero_light_dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#CBD5E1" opacity="0.32"/>
+    </pattern>
+    <clipPath id="hero_light_frame_clip">
+      <rect x="1" y="1" width="848" height="218" rx="16"/>
+    </clipPath>
+    <style><![CDATA[
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      .ping {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: hero_light_ping 2.4s cubic-bezier(0, 0, 0.2, 1) infinite;
+      }
+      .signal-pulse {
+        stroke-dasharray: 46 390;
+        stroke-dashoffset: 436;
+        animation: hero_light_flow 3.4s linear infinite;
+      }
+      .node-a { animation: hero_light_pulse 2.6s ease-in-out infinite; }
+      .node-b { animation: hero_light_pulse 2.6s ease-in-out 0.85s infinite; }
+      .node-c { animation: hero_light_pulse 2.6s ease-in-out 1.7s infinite; }
+      @keyframes hero_light_ping {
+        0% { transform: scale(1); opacity: 0.75; }
+        75%, 100% { transform: scale(2.8); opacity: 0; }
+      }
+      @keyframes hero_light_flow {
+        0% { stroke-dashoffset: 436; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes hero_light_pulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+    ]]></style>
+  </defs>
+
+  <g clip-path="url(#hero_light_frame_clip)">
+    <rect x="1" y="1" width="848" height="218" rx="16" fill="url(#hero_light_bg)"/>
+    <rect x="1" y="1" width="848" height="218" fill="url(#hero_light_dots)"/>
+    <rect x="1" y="1" width="848" height="218" fill="url(#hero_light_glow)"/>
+    <line x1="24" y1="1.5" x2="826" y2="1.5" stroke="url(#hero_light_top_edge)" stroke-width="1.5"/>
+  </g>
+  <rect x="1" y="1" width="848" height="218" rx="16" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Left Identity Column -->
+  <g>
+    <rect x="36" y="32" width="224" height="24" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+    <circle cx="51" cy="44" r="3.5" fill="#059669" class="ping"/>
+    <circle cx="51" cy="44" r="3.5" fill="#059669"/>
+    <text x="64" y="47.5" class="mono" font-size="10" font-weight="600" letter-spacing="1.0" fill="#0F172A">SYSTEMS ONLINE · ASA CO.</text>
+
+    <text x="36" y="102" class="sans" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#0F172A">Faraz Golshahi</text>
+    <text x="36" y="131" class="sans" font-size="14" font-weight="500" fill="#475569">Senior Software Engineer · Distributed Systems Architect</text>
+
+    <!-- Focus Micro-Pills -->
+    <g transform="translate(36, 158)">
+      <rect x="0" y="0" width="108" height="26" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="54" y="16.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">HFT Backends</text>
+
+      <rect x="116" y="0" width="132" height="26" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="182" y="16.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">Cloud-Native K8s</text>
+
+      <rect x="256" y="0" width="104" height="26" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="308" y="16.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#0F172A">Open-Source</text>
+    </g>
+  </g>
+
+  <!-- Right Distributed Telemetry Monitor -->
+  <g>
+    <rect x="506" y="24" width="312" height="172" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+
+    <!-- Monitor Header -->
+    <text x="520" y="43" class="mono" font-size="9" font-weight="600" letter-spacing="0.9" fill="#64748B">DISTRIBUTED TELEMETRY</text>
+    <text x="804" y="43" text-anchor="end" class="mono" font-size="9" font-weight="600" fill="#0284C7">FIFO · P99 &lt; 2ms</text>
+    <line x1="507" y1="53" x2="817" y2="53" stroke="#CBD5E1" stroke-width="1"/>
+
+    <!-- Oscilloscope Precision Grid -->
+    <g stroke="#E2E8F0" stroke-width="0.8" opacity="0.65">
+      <line x1="520" y1="80" x2="804" y2="80"/>
+      <line x1="520" y1="108" x2="804" y2="108"/>
+      <line x1="520" y1="136" x2="804" y2="136"/>
+      <line x1="567" y1="60" x2="567" y2="156"/>
+      <line x1="615" y1="60" x2="615" y2="156"/>
+      <line x1="662" y1="60" x2="662" y2="156"/>
+      <line x1="710" y1="60" x2="710" y2="156"/>
+      <line x1="757" y1="60" x2="757" y2="156"/>
+    </g>
+
+    <!-- Area Fill Under Primary Signal -->
+    <path d="M 520 132 C 542 132, 552 114, 570 108 C 588 102, 594 82, 615 84 C 636 86, 646 122, 668 118 C 690 114, 698 72, 720 74 C 742 76, 750 106, 770 96 C 785 89, 793 80, 804 78 L 804 156 L 520 156 Z"
+          fill="url(#hero_light_wave_area)"/>
+
+    <!-- Ghost Echo Curve -->
+    <path d="M 520 138 C 548 134, 560 120, 582 118 C 606 116, 616 96, 640 100 C 664 104, 676 128, 700 120 C 724 112, 738 86, 762 94 C 780 100, 792 92, 804 88"
+          fill="none" stroke="#4F46E5" stroke-width="1.4" opacity="0.38" stroke-linecap="round"/>
+
+    <!-- Primary Signal Curve -->
+    <path d="M 520 132 C 542 132, 552 114, 570 108 C 588 102, 594 82, 615 84 C 636 86, 646 122, 668 118 C 690 114, 698 72, 720 74 C 742 76, 750 106, 770 96 C 785 89, 793 80, 804 78"
+          fill="none" stroke="url(#hero_light_wave_stroke)" stroke-width="2.1" stroke-linecap="round"/>
+
+    <!-- Animated Signal Packet -->
+    <path d="M 520 132 C 542 132, 552 114, 570 108 C 588 102, 594 82, 615 84 C 636 86, 646 122, 668 118 C 690 114, 698 72, 720 74 C 742 76, 750 106, 770 96 C 785 89, 793 80, 804 78"
+          fill="none" stroke="#0284C7" stroke-width="2.6" stroke-linecap="round" class="signal-pulse"/>
+
+    <!-- Distributed Cluster Nodes -->
+    <g>
+      <circle cx="615" cy="84" r="6" fill="#0284C7" opacity="0.2" class="node-a"/>
+      <circle cx="615" cy="84" r="3" fill="#0284C7" stroke="#F8FAFC" stroke-width="1.2"/>
+
+      <circle cx="720" cy="74" r="6.5" fill="#0284C7" opacity="0.22" class="node-b"/>
+      <circle cx="720" cy="74" r="3.2" fill="#0284C7" stroke="#F8FAFC" stroke-width="1.2"/>
+
+      <circle cx="770" cy="96" r="6" fill="#059669" opacity="0.22" class="node-c"/>
+      <circle cx="770" cy="96" r="3" fill="#059669" stroke="#F8FAFC" stroke-width="1.2"/>
+    </g>
+
+    <!-- Monitor Footer Strip -->
+    <line x1="507" y1="164" x2="817" y2="164" stroke="#CBD5E1" stroke-width="1"/>
+    <g class="mono" font-size="8.5" font-weight="600" fill="#475569">
+      <circle cx="524" cy="180" r="2.5" fill="#0284C7"/>
+      <text x="532" y="183">EVENT-LOOP</text>
+
+      <circle cx="618" cy="180" r="2.5" fill="#4F46E5"/>
+      <text x="626" y="183">K8S-GITOPS</text>
+
+      <circle cx="718" cy="180" r="2.5" fill="#059669"/>
+      <text x="726" y="183">ZERO-LOSS</text>
+    </g>
+  </g>
+</svg>

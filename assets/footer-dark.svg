@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="36" viewBox="0 0 850 36" role="img" aria-label="Automated Telemetry Footer">
+  <defs>
+    <linearGradient id="ftr_dark_line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="80%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0"/>
+    </linearGradient>
+    <style><![CDATA[
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    ]]></style>
+  </defs>
+  <line x1="20" y1="7" x2="830" y2="7" stroke="url(#ftr_dark_line)" stroke-width="1"/>
+  <text x="425" y="26" text-anchor="middle" class="mono" font-size="9.5" font-weight="500" letter-spacing="1.4" fill="#64748B">AUTOMATED TELEMETRY ENGINE · DARK &amp; LIGHT ADAPTIVE · FARAZ GOLSHAHI</text>
+</svg>
