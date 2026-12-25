@@ -428,10 +428,10 @@ def render_hero_svg(mode: str) -> str:
 
   <!-- Left Identity Column -->
   <g>
-    <rect x="36" y="32" width="224" height="24" rx="12" fill="{t['pill_bg']}" stroke="{t['pill_border']}" stroke-width="1"/>
+    <rect x="36" y="32" width="144" height="24" rx="12" fill="{t['pill_bg']}" stroke="{t['pill_border']}" stroke-width="1"/>
     <circle cx="51" cy="44" r="3.5" fill="{t['green']}" class="ping"/>
     <circle cx="51" cy="44" r="3.5" fill="{t['green']}"/>
-    <text x="64" y="47.5" class="mono" font-size="10" font-weight="600" letter-spacing="1.0" fill="{t['text']}">SYSTEMS ONLINE · ASA CO.</text>
+    <text x="64" y="47.5" class="mono" font-size="10" font-weight="600" letter-spacing="1.0" fill="{t['text']}">SYSTEMS ONLINE</text>
 
     <text x="36" y="102" class="sans" font-size="36" font-weight="700" letter-spacing="-0.8" fill="{t['text']}">Faraz Golshahi</text>
     <text x="36" y="131" class="sans" font-size="14" font-weight="500" fill="{t['sub']}">Senior Software Engineer · Distributed Systems Architect</text>

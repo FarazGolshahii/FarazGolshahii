@@ -71,10 +71,10 @@
 
   <!-- Left Identity Column -->
   <g>
-    <rect x="36" y="32" width="224" height="24" rx="12" fill="#152033" stroke="#24344D" stroke-width="1"/>
+    <rect x="36" y="32" width="144" height="24" rx="12" fill="#152033" stroke="#24344D" stroke-width="1"/>
     <circle cx="51" cy="44" r="3.5" fill="#10B981" class="ping"/>
     <circle cx="51" cy="44" r="3.5" fill="#10B981"/>
-    <text x="64" y="47.5" class="mono" font-size="10" font-weight="600" letter-spacing="1.0" fill="#F8FAFC">SYSTEMS ONLINE · ASA CO.</text>
+    <text x="64" y="47.5" class="mono" font-size="10" font-weight="600" letter-spacing="1.0" fill="#F8FAFC">SYSTEMS ONLINE</text>
 
     <text x="36" y="102" class="sans" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#F8FAFC">Faraz Golshahi</text>
     <text x="36" y="131" class="sans" font-size="14" font-weight="500" fill="#94A3B8">Senior Software Engineer · Distributed Systems Architect</text>

@@ -17,7 +17,7 @@
 <br/>
 
 Architecting high-load, fault-tolerant backends for **High-Frequency Trading (HFT)** platforms, cloud-native **Kubernetes** infrastructure, and **local-first AI tooling**.
-Currently engineering mission-critical systems at **Asa Co.** and contributing to open-source ecosystems (**Angular**, **GitExtensions**, **KubeStellar**).
+Engineering mission-critical systems and contributing to open-source ecosystems (**Angular**, **GitExtensions**, **KubeStellar**).
 
 </div>
 
