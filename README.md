@@ -85,12 +85,12 @@ Engineering mission-critical systems and actively contributing to open-source ec
 
 | Repository | Pull Request | Stars | Merged |
 |:---|:---|---:|:---:|
-| [`arkorlab/upwind`](https://github.com/arkorlab/upwind) | [#775 fix(upwind): parse pnpm-workspace.yaml with yaml in upwind migrate](https://github.com/arkorlab/upwind/pull/775) | 190 ★ | `2026-12-24` |
+| [`HuhDept/WinRust`](https://github.com/HuhDept/WinRust) | [#3282 common, topbar, rust-settings: captive portal Wi-Fi sign-in link…](https://github.com/HuhDept/WinRust/pull/3282) | 15.9k ★ | `2026-12-26` |
+| [`arkorlab/upwind`](https://github.com/arkorlab/upwind) | [#775 fix(upwind): parse pnpm-workspace.yaml with yaml in upwind migrate](https://github.com/arkorlab/upwind/pull/775) | 192 ★ | `2026-12-24` |
 | [`angular/angular`](https://github.com/angular/angular) | [#72621 fix(forms): attach standard schema issues to deepest existing fie…](https://github.com/angular/angular/pull/72621) | 101.6k ★ | `2026-12-23` |
 | [`gitextensions/gitextensions`](https://github.com/gitextensions/gitextensions) | [#13545 feat(clone): support partial clone filters (blobless and treeless)](https://github.com/gitextensions/gitextensions/pull/13545) | 8.7k ★ | `2026-12-22` |
 | [`fishaudio/fish-audio-typescript`](https://github.com/fishaudio/fish-audio-typescript) | [#130 fix: validate WebSocket handshake headers and reject control char…](https://github.com/fishaudio/fish-audio-typescript/pull/130) | 16 ★ | `2026-12-22` |
 | [`kubestellar/console`](https://github.com/kubestellar/console) | [#26283 docs(components): add the Service Status card reference page (iss…](https://github.com/kubestellar/console/pull/26283) | 163 ★ | `2026-12-21` |
-| [`Smartdevs17/agenticpay`](https://github.com/Smartdevs17/agenticpay) | [#1900 refactor(escrow): rewrite state machine with explicit transition…](https://github.com/Smartdevs17/agenticpay/pull/1900) | 4 ★ | `2026-12-21` |
 
 <!-- OSS_END -->
 
