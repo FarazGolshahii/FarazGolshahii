@@ -36,7 +36,7 @@
   <circle cx="34" cy="27" r="3.5" fill="#10B981" class="ping"/>
   <circle cx="34" cy="27" r="3.5" fill="#10B981"/>
   <text x="46" y="30.5" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#F8FAFC">LIVE GITHUB TELEMETRY</text>
-  <text x="822" y="30.5" text-anchor="end" class="mono" font-size="9.5" font-weight="500" fill="#64748B">SYNCED 2026-12-26 UTC · AUTO-UPDATED</text>
+  <text x="822" y="30.5" text-anchor="end" class="mono" font-size="9.5" font-weight="500" fill="#64748B">SYNCED 2026-12-27 UTC · AUTO-UPDATED</text>
 
   <!-- Row 1: KPI Tiles -->
   <g>
@@ -114,11 +114,11 @@
       <rect x="650" y="218" width="14" height="4" rx="3.5" fill="#1E293B" opacity="0.75"/>
       <rect x="670" y="218" width="14" height="4" rx="3.5" fill="#1E293B" opacity="0.75"/>
       <rect x="690" y="218" width="14" height="4" rx="3.5" fill="#1E293B" opacity="0.75"/>
-      <rect x="710" y="218" width="14" height="4" rx="3.5" fill="#1E293B" opacity="0.75"/>
-      <rect x="730" y="212" width="14" height="10" rx="3.5" fill="url(#tel_dark_bar_grad)" opacity="1"/>
-      <rect x="750" y="201" width="14" height="21" rx="3.5" fill="url(#tel_dark_bar_grad)" opacity="1"/>
-      <rect x="770" y="218" width="14" height="4" rx="3.5" fill="#1E293B" opacity="0.75"/>
-      <rect x="790" y="168" width="14" height="54" rx="3.5" fill="url(#tel_dark_bar_peak)" opacity="1"/>
+      <rect x="710" y="212" width="14" height="10" rx="3.5" fill="url(#tel_dark_bar_grad)" opacity="1"/>
+      <rect x="730" y="201" width="14" height="21" rx="3.5" fill="url(#tel_dark_bar_grad)" opacity="1"/>
+      <rect x="750" y="218" width="14" height="4" rx="3.5" fill="#1E293B" opacity="0.75"/>
+      <rect x="770" y="168" width="14" height="54" rx="3.5" fill="url(#tel_dark_bar_peak)" opacity="1"/>
+      <rect x="790" y="218" width="14" height="4" rx="3.5" fill="#1E293B" opacity="0.75"/>
     </g>
 
     <text x="490" y="237" class="mono" font-size="8.5" font-weight="500" fill="#64748B">16W AGO</text>
